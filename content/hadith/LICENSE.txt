@@ -1,0 +1,7 @@
+Arabic hadeeth text and explanations © HadeethEnc.com and contributors.
+Source: https://hadeethenc.com/ar/home
+Terms: https://hadeethenc.com/ar/api-docs
+Redistribution policy: https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub/blob/main/README_AR.md
+Preserve original texts and attribution. Review source updates before replacement.
+Changes: selected Arabic records converted to local JSON with verification metadata.
+Acquired 2027-01-01. No separate text edition number was returned.

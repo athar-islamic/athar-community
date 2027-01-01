@@ -1,0 +1,22 @@
+{
+  "id": 5351,
+  "title": "ليس الشديد بالصرعة، إنما الشديد الذي يملك نفسه عند الغضب",
+  "hadeeth": "عن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال: «لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ، إِنَّمَا الشَّدِيدُ الَّذِي يَمْلِكُ نَفْسَهُ عِنْدَ الْغَضَبِ».",
+  "grade": "صحيح",
+  "attribution": "متفق عليه",
+  "explanation": "يُبَيِّنُ النبيُّ صلى الله عليه وسلم أنَّ القوةَ الحقيقيةَ ليست قوةَ الجَسَد، أو الذي يَصْرَعُ غيرَه من الأقوياء، وإنما القويُّ الشديدُ هو الذي جاهَدَ نفسَه وقَهَرَها حينما يَشتدُّ به الغضبُ؛ لأنَّ هذا يدل على قوّة تَمَكُّنِهِ من نفسه وتَغَلُّبِه على الشيطان.",
+  "reference": "صحيح البخاري (8/ 28) (6114).\nصحيح مسلم (4/ 2014) (2609).\nمنحة العلام في شرح بلوغ المرام، لعبد الله الفوزان (10/ 198).\nتوضيح الأحكام من بلوغ المرام، للبسام (7/ 394).\nنزهة المتقين شرح رياض الصالحين، (538).\nبهجة الناظرين شرح رياض الصالحين، للهلالي (1/ 698).",
+  "category": "character",
+  "narrator": "أبو هريرة",
+  "book": "صحيح البخاري",
+  "number": "6114",
+  "checkedAgainst": "https://sunnah.com/bukhari:6114",
+  "publisher": "HadeethEnc.com",
+  "url": "https://hadeethenc.com/ar/browse/hadith/5351",
+  "acquired": "2027-01-01",
+  "sourceHash": "151206a506356688e77dc891106e26c7b7f65bb64a7813136b80d68dce691c57",
+  "api": "https://hadeethenc.com/api/v1/hadeeths/one/?id=5351&language=ar",
+  "terms": "https://hadeethenc.com/ar/api-docs",
+  "policy": "https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub/blob/main/README_AR.md",
+  "status": "source-checked; independent human review pending"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "/athar-community/",
+  "start_url": "/athar-community/",
+  "scope": "/athar-community/",
+  "display": "standalone",
+  "name": "أثر · موتانا وموتى المسلمين",
+  "short_name": "أثر",
+  "description": "منصة أثر، صدقة جارية عن موتانا وموتى المسلمين. للقرآن الكريم والأذكار والأدعية والأحاديث الصحيحة، مع أدوات الصلاة والقبلة.",
+  "lang": "ar",
+  "dir": "rtl",
+  "theme_color": "#064e3b",
+  "background_color": "#f8f5ec",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

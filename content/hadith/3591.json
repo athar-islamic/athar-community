@@ -1,0 +1,22 @@
+{
+  "id": 3591,
+  "title": "الصلوات الخمس، والجمعة إلى الجمعة، ورمضان إلى رمضان، مكفرات ما بينهن إذا اجتنب الكبائر",
+  "hadeeth": "عن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم كان يقول: «الصَّلَوَاتُ الْخَمْسُ، وَالْجُمُعَةُ إِلَى الْجُمُعَةِ، وَرَمَضَانُ إِلَى رَمَضَانَ، مُكَفِّرَاتٌ مَا بَيْنَهُنَّ إِذَا اجْتَنَبَ الْكَبَائِرَ».",
+  "grade": "صحيح",
+  "attribution": "رواه مسلم",
+  "explanation": "يخبر النبي صلى الله عليه وسلم أن الصلوات الخمس المفروضة في اليوم والليلة، وصلاة الجمعة كل أسبوع، وصوم شهر رمضان كل عام، مكفرات لما بينها من صغائر الذنوب بشرط اجتناب الكبائر، \nأما الكبائر كالزنا وشرب الخمر فلا تُكفر إلا بالتوبة.",
+  "reference": "صحيح مسلم (1/ 209) (233).\nشرح رياض الصالحين، لابن عثيمين (2/ 183).\nنزهة المتقين بشرح رياض الصالحين، لمصطفى سعيد الخن (1/ 158).\nتطريز رياض الصالحين، لفيصل آل مبارك (ص108).\nبهجة الناظرين شرح رياض الصالحين، لسليم بن عيد الهلالي  (1/ 209).",
+  "category": "worship",
+  "narrator": "أبو هريرة",
+  "book": "صحيح مسلم",
+  "number": "233",
+  "checkedAgainst": "https://sunnah.com/muslim:233a",
+  "publisher": "HadeethEnc.com",
+  "url": "https://hadeethenc.com/ar/browse/hadith/3591",
+  "acquired": "2027-01-01",
+  "sourceHash": "1d3ce7bba19ccc88c744773613d65c0e081379d7074bbd92eef9b207564832aa",
+  "api": "https://hadeethenc.com/api/v1/hadeeths/one/?id=3591&language=ar",
+  "terms": "https://hadeethenc.com/ar/api-docs",
+  "policy": "https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub/blob/main/README_AR.md",
+  "status": "source-checked; independent human review pending"
+}

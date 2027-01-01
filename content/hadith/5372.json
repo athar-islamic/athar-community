@@ -1,0 +1,22 @@
+{
+  "id": 5372,
+  "title": "من أحب أن يبسط له في رزقه، وينسأ له في أثره، فليصل رحمه",
+  "hadeeth": "عن أنس بن مالك رضي الله عنه أن رسول الله صلى الله عليه وسلم قال: «مَنْ أَحَبَّ أَنْ يُبْسَطَ لَهُ فِي رِزْقِهِ، وَيُنْسَأَ لَهُ فِي أَثَرِهِ، فَلْيَصِلْ رَحِمَهُ».",
+  "grade": "صحيح",
+  "attribution": "متفق عليه",
+  "explanation": "يَحُثُّ النبيُّ صلى الله عليه وسلم على صِلة الأقاربِ بالزيارة والإكرام البدني والمالي وغير ذلك، وأنها سببٌ في سَعة الرزق وطول العمر.",
+  "reference": "صحيح البخاري (8/ 5) (5986).\nصحيح مسلم (4/ 1982) (2557).\nتوضيح الأحكام من بلوغ المرام، للبسام (7/ 320).\nشرح رياض الصالحين، لابن عثيمين (3/ 188).\nفتح ذي الجلال والإكرام شرح بلوغ المرام، لابن عثيمين (6/ 275).\nتطريز رياض الصالحين، لفيصل المبارك (ص224).\nمنحة العلام في شرح بلوغ المرام، لعبد الله الفوزان (10/ 81).",
+  "category": "family",
+  "narrator": "أنس بن مالك",
+  "book": "صحيح البخاري",
+  "number": "5986",
+  "checkedAgainst": "https://sunnah.com/bukhari:5986",
+  "publisher": "HadeethEnc.com",
+  "url": "https://hadeethenc.com/ar/browse/hadith/5372",
+  "acquired": "2027-01-01",
+  "sourceHash": "84c7b3a58425c9869efa6b52cb503d0d05395dee3bf98e156a74ffddefab23ff",
+  "api": "https://hadeethenc.com/api/v1/hadeeths/one/?id=5372&language=ar",
+  "terms": "https://hadeethenc.com/ar/api-docs",
+  "policy": "https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub/blob/main/README_AR.md",
+  "status": "source-checked; independent human review pending"
+}

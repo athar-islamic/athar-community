@@ -1,0 +1,22 @@
+{
+  "id": 5913,
+  "title": "خيركم من تعلم القرآن وعلمه",
+  "hadeeth": "عن عثمان رضي الله عنه عن النبي صلى الله عليه وسلم قال: «خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ».",
+  "grade": "صحيح",
+  "attribution": "رواه البخاري",
+  "explanation": "يُخْبِرُ النبيُّ صلى الله عليه وسلم أنَّ أفضلَ المسلمين وأعلاهم عند الله درجة: مَن تَعَلَّم القرآنَ، تلاوةً وحفظًا وترتيلًا وفقهًا وتفسيرًا، وعَلَّمَ غيرَه ما عنده من علوم القرآن مع عَمَلِهِ به.",
+  "reference": "صحيح البخاري (6/ 192) (5027).\nفتح الباري شرح صحيح البخاري، لابن حجر العسقلاني (1/ 374).\nبهجة الناظرين شرح رياض الصالحين، لسليم الهلالي (2/ 226).\nنزهة المتقين شرح رياض الصالحين، لمصطفى الخن وغيره (1/ 740).\nشرح رياض الصالحين، لابن عثيمين (4/ 638).",
+  "category": "quran",
+  "narrator": "عثمان بن عفان",
+  "book": "صحيح البخاري",
+  "number": "5027",
+  "checkedAgainst": "https://sunnah.com/bukhari:5027",
+  "publisher": "HadeethEnc.com",
+  "url": "https://hadeethenc.com/ar/browse/hadith/5913",
+  "acquired": "2027-01-01",
+  "sourceHash": "ceba61a7f20d32392e679f8a7d4ccfdddd551721dd880e2d3fd0db2aa41bc5f5",
+  "api": "https://hadeethenc.com/api/v1/hadeeths/one/?id=5913&language=ar",
+  "terms": "https://hadeethenc.com/ar/api-docs",
+  "policy": "https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub/blob/main/README_AR.md",
+  "status": "source-checked; independent human review pending"
+}

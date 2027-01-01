@@ -1,0 +1,812 @@
+{
+  "metadata": {
+    "publisher": "Tanzil.info",
+    "version": "1.0",
+    "copyright": "(C) 2008-2009 Tanzil.info",
+    "url": "https://tanzil.net/res/text/metadata/quran-data.js",
+    "sha256": "9e9930c592aaa34b5c7a79ff4e99ffdc782263a266090bfe2c49e4ed4bac4ca4",
+    "license": "https://creativecommons.org/licenses/by/3.0/",
+    "changes": "Selected chapter names and verse counts, converted to JSON."
+  },
+  "edition": "Uthmani 1.1",
+  "surahs": [
+    {
+      "id": 1,
+      "name": "الفاتحة",
+      "count": 7,
+      "file": "surahs/001.json",
+      "sha256": "2bd8633c06e390ddbac6cfb1aadbb43ff2c7cda3f4e89b1e1dab2182c2a54b97"
+    },
+    {
+      "id": 2,
+      "name": "البقرة",
+      "count": 286,
+      "file": "surahs/002.json",
+      "sha256": "c63409fcccadd1c6b67db8bcbdd2f379abd10dda49f2f6e59c1f63e40e1e381a"
+    },
+    {
+      "id": 3,
+      "name": "آل عمران",
+      "count": 200,
+      "file": "surahs/003.json",
+      "sha256": "46c7f4c65ddd58d67969e570e16429a6ae95a7fef8f06631c73e87b811760a0d"
+    },
+    {
+      "id": 4,
+      "name": "النساء",
+      "count": 176,
+      "file": "surahs/004.json",
+      "sha256": "69fbc78108b53ab3f066a1afa4d402cb6047a730872d9cdb4330064584715602"
+    },
+    {
+      "id": 5,
+      "name": "المائدة",
+      "count": 120,
+      "file": "surahs/005.json",
+      "sha256": "c0349743c1d9f4da40ba44721ffa762985794f2dd3210efdbdc6177cfd23a08f"
+    },
+    {
+      "id": 6,
+      "name": "الأنعام",
+      "count": 165,
+      "file": "surahs/006.json",
+      "sha256": "8283d3a661237bb6a9d6e4cb91bfc0151813cb45dc283e92e31234732c7d9225"
+    },
+    {
+      "id": 7,
+      "name": "الأعراف",
+      "count": 206,
+      "file": "surahs/007.json",
+      "sha256": "f3359182c2bc7f6da1762f269a92aac525305c7fc73364806ef4e492c3e0cc3c"
+    },
+    {
+      "id": 8,
+      "name": "الأنفال",
+      "count": 75,
+      "file": "surahs/008.json",
+      "sha256": "9da7be5d899965fe226326dd01a8e73cb84d598d7d2d0f54d50832ea492ae7f6"
+    },
+    {
+      "id": 9,
+      "name": "التوبة",
+      "count": 129,
+      "file": "surahs/009.json",
+      "sha256": "dff7b31568f75660653c55d54307f20574c75a07e7519abece8785226086f3c5"
+    },
+    {
+      "id": 10,
+      "name": "يونس",
+      "count": 109,
+      "file": "surahs/010.json",
+      "sha256": "6041969c3204dc99c6664b368279e2f1d3495b0f41a55e37b400d85303eb807d"
+    },
+    {
+      "id": 11,
+      "name": "هود",
+      "count": 123,
+      "file": "surahs/011.json",
+      "sha256": "4c0d8a2ebf32a286a48db996e414cb75d72bcb6b53d06834809adf9a90eba2bf"
+    },
+    {
+      "id": 12,
+      "name": "يوسف",
+      "count": 111,
+      "file": "surahs/012.json",
+      "sha256": "88c42049311424311fc058cd65fb362b73e8cfa418a64a8284df9b3faf8b2ac6"
+    },
+    {
+      "id": 13,
+      "name": "الرعد",
+      "count": 43,
+      "file": "surahs/013.json",
+      "sha256": "f0d860113edc3f4859be14a55a688b1f3fba6e0fe2d3d6bb02936e0557b53d08"
+    },
+    {
+      "id": 14,
+      "name": "ابراهيم",
+      "count": 52,
+      "file": "surahs/014.json",
+      "sha256": "68d42c5a39049d648ac4c8a896d4806c2cbeafa1f40c5e3505d92cff2bc477f7"
+    },
+    {
+      "id": 15,
+      "name": "الحجر",
+      "count": 99,
+      "file": "surahs/015.json",
+      "sha256": "9f584a74291901a2f4b2c93e69ab5bc1bdc2ecc698e8cf781ea0a0bca33f8a9a"
+    },
+    {
+      "id": 16,
+      "name": "النحل",
+      "count": 128,
+      "file": "surahs/016.json",
+      "sha256": "81ecd4adc5e6f4a7add3cdcba4aface2c1865acd33911a30ea0494c2f9860515"
+    },
+    {
+      "id": 17,
+      "name": "الإسراء",
+      "count": 111,
+      "file": "surahs/017.json",
+      "sha256": "fdd59e120e654744c0988d7352cb1a0c76b71eea55ef1aa677ae41c5db1105dd"
+    },
+    {
+      "id": 18,
+      "name": "الكهف",
+      "count": 110,
+      "file": "surahs/018.json",
+      "sha256": "eb15b37253b4e24f4e3a1d8a114b43fb4d190c4c181ad15aaf42eacffd722ccf"
+    },
+    {
+      "id": 19,
+      "name": "مريم",
+      "count": 98,
+      "file": "surahs/019.json",
+      "sha256": "b5c1408e730c77498f3babe413f913bb0229332d6ebd6210fe0674fd57849c92"
+    },
+    {
+      "id": 20,
+      "name": "طه",
+      "count": 135,
+      "file": "surahs/020.json",
+      "sha256": "50c348fb8c46dccaee51682841acc58b3f175b60fe0f439b1ea29d03b75ccf82"
+    },
+    {
+      "id": 21,
+      "name": "الأنبياء",
+      "count": 112,
+      "file": "surahs/021.json",
+      "sha256": "19367f7f0d96f6ac8268bb64dfb869fdcb5f6d74d4ee00148f50ac2ac6df9057"
+    },
+    {
+      "id": 22,
+      "name": "الحج",
+      "count": 78,
+      "file": "surahs/022.json",
+      "sha256": "d0d7f8f5846e6a24430433c59b2dfdc12d1da1255ebf4a2154a917d8e9361336"
+    },
+    {
+      "id": 23,
+      "name": "المؤمنون",
+      "count": 118,
+      "file": "surahs/023.json",
+      "sha256": "6140e67edb25d6a15c2655fb92b012a1f659972c3d046abace4867fb42da8efe"
+    },
+    {
+      "id": 24,
+      "name": "النور",
+      "count": 64,
+      "file": "surahs/024.json",
+      "sha256": "5fa429c08943b890bc3b0b4172b0b4679b7027cd7c04df02f1e1d957f4b28a50"
+    },
+    {
+      "id": 25,
+      "name": "الفرقان",
+      "count": 77,
+      "file": "surahs/025.json",
+      "sha256": "4d9041321a1030ef02ae4f48292b1bcb667d4e19db4e7d0c5ddc1139a9206e58"
+    },
+    {
+      "id": 26,
+      "name": "الشعراء",
+      "count": 227,
+      "file": "surahs/026.json",
+      "sha256": "bdec6c1a79317a78ff824ae679063f66ca26340d05ec7d76cc43c28c284835fe"
+    },
+    {
+      "id": 27,
+      "name": "النمل",
+      "count": 93,
+      "file": "surahs/027.json",
+      "sha256": "b1e9756f58c1b4c550d353e2cc5baacf91aa3fcd4b7766da2e81d5bf5ad62d95"
+    },
+    {
+      "id": 28,
+      "name": "القصص",
+      "count": 88,
+      "file": "surahs/028.json",
+      "sha256": "0598992e4168f47f25c9246f354fb4aaab821aed478e0c3396640310ea064851"
+    },
+    {
+      "id": 29,
+      "name": "العنكبوت",
+      "count": 69,
+      "file": "surahs/029.json",
+      "sha256": "61948b246da634cd20251f70457b5efbca4daec0f6392c384655ea1b1e3c8e5e"
+    },
+    {
+      "id": 30,
+      "name": "الروم",
+      "count": 60,
+      "file": "surahs/030.json",
+      "sha256": "261ecf078e0aa9d67f98d12f14ccd0a95b7d6ffef7c2349803a47ef5459c6c3a"
+    },
+    {
+      "id": 31,
+      "name": "لقمان",
+      "count": 34,
+      "file": "surahs/031.json",
+      "sha256": "3397364525c5efc914e3b80c7c6debaaf6760fad761e34762e4495573d9486f6"
+    },
+    {
+      "id": 32,
+      "name": "السجدة",
+      "count": 30,
+      "file": "surahs/032.json",
+      "sha256": "165b749f5263ea372e2366b7625cf0a4479512108d961f0d853f013d54060742"
+    },
+    {
+      "id": 33,
+      "name": "الأحزاب",
+      "count": 73,
+      "file": "surahs/033.json",
+      "sha256": "a3eb520cef12876dc02474984394c1ef93e2146268fbda3a461985a19b58bfec"
+    },
+    {
+      "id": 34,
+      "name": "سبإ",
+      "count": 54,
+      "file": "surahs/034.json",
+      "sha256": "3bdb762739b1070a42dcf8596859d91242e521deb10fbec2e063c054d2f0dbda"
+    },
+    {
+      "id": 35,
+      "name": "فاطر",
+      "count": 45,
+      "file": "surahs/035.json",
+      "sha256": "7c2990ea2f8e892c1f53c72e1ff687a2fc8a7523ced413d81ffe8714ee675dab"
+    },
+    {
+      "id": 36,
+      "name": "يس",
+      "count": 83,
+      "file": "surahs/036.json",
+      "sha256": "7216b6baf97b24e68532626a3eeacd0f056a03544963fa7395a6dd534efd957a"
+    },
+    {
+      "id": 37,
+      "name": "الصافات",
+      "count": 182,
+      "file": "surahs/037.json",
+      "sha256": "d5f9354efdf8dce1e04eff8ff9efcbc88e1b065bef4d3db33aaad3bafc68bd0b"
+    },
+    {
+      "id": 38,
+      "name": "ص",
+      "count": 88,
+      "file": "surahs/038.json",
+      "sha256": "a230d4c248e61377433e575b8aaf5470eaabdd5c5a5b408d7be521ec1205a6d6"
+    },
+    {
+      "id": 39,
+      "name": "الزمر",
+      "count": 75,
+      "file": "surahs/039.json",
+      "sha256": "9a90d11f6314ac56bf36f625195e8139d05e096fc5b931b3747432282c1c0584"
+    },
+    {
+      "id": 40,
+      "name": "غافر",
+      "count": 85,
+      "file": "surahs/040.json",
+      "sha256": "37840572d42319bc03518d729234da75bbe1e1fabc7d1ebd3b7f5093eb5cabf7"
+    },
+    {
+      "id": 41,
+      "name": "فصلت",
+      "count": 54,
+      "file": "surahs/041.json",
+      "sha256": "9f4e78d1a8d66b7af3664d4ee9b25993b757cea51c8606ff8c7eef7264a85a06"
+    },
+    {
+      "id": 42,
+      "name": "الشورى",
+      "count": 53,
+      "file": "surahs/042.json",
+      "sha256": "43036a5a03773c6cd94d1deccc72dd31ccb8073006473fbe2cb5df3406c1f94e"
+    },
+    {
+      "id": 43,
+      "name": "الزخرف",
+      "count": 89,
+      "file": "surahs/043.json",
+      "sha256": "c444e6289ef2bfda4345e3f3a790f36833a6a3a75f4dd45cbbe779da146ee637"
+    },
+    {
+      "id": 44,
+      "name": "الدخان",
+      "count": 59,
+      "file": "surahs/044.json",
+      "sha256": "74c2dfbbbfa3f5b8729a9d08b607d70849f340bc2b1e39740d715b53b64bc9fc"
+    },
+    {
+      "id": 45,
+      "name": "الجاثية",
+      "count": 37,
+      "file": "surahs/045.json",
+      "sha256": "131dd33ffe72e4d3725543cb32aa26bebe7fcaa4a0cc6314fd16f6bc8409e427"
+    },
+    {
+      "id": 46,
+      "name": "الأحقاف",
+      "count": 35,
+      "file": "surahs/046.json",
+      "sha256": "6c1014cfacdd64a499a3a3126effecbfbcd983da2f892c2145669386175c705d"
+    },
+    {
+      "id": 47,
+      "name": "محمد",
+      "count": 38,
+      "file": "surahs/047.json",
+      "sha256": "528231ef7e0d08705ce100d694f38868784df3028505b1a831a4af5e6cf5b493"
+    },
+    {
+      "id": 48,
+      "name": "الفتح",
+      "count": 29,
+      "file": "surahs/048.json",
+      "sha256": "3bf2e695ba35128b38ced0be2dfb1f5d273e6c3e5ca583cb7a00b88a89a75d6d"
+    },
+    {
+      "id": 49,
+      "name": "الحجرات",
+      "count": 18,
+      "file": "surahs/049.json",
+      "sha256": "8338f121a4d8c28792ff40dcf824dd7e6b390dd5c04ba77f2917a2c00d5a0f24"
+    },
+    {
+      "id": 50,
+      "name": "ق",
+      "count": 45,
+      "file": "surahs/050.json",
+      "sha256": "4114609ea1304711d9379cc4dbe6f59d997a894f2fb2181973b2f572b128c645"
+    },
+    {
+      "id": 51,
+      "name": "الذاريات",
+      "count": 60,
+      "file": "surahs/051.json",
+      "sha256": "f6e1b3e86d2cb406b6b0a7c17da2eb897ab6d8d2b3bc02303285ed5531cf7b53"
+    },
+    {
+      "id": 52,
+      "name": "الطور",
+      "count": 49,
+      "file": "surahs/052.json",
+      "sha256": "e089da00da7684e120426cf8a23916e7855940f13e4eee2958cc03ae839b6dd4"
+    },
+    {
+      "id": 53,
+      "name": "النجم",
+      "count": 62,
+      "file": "surahs/053.json",
+      "sha256": "2f2ebdede5a6814f19524878d6b27de2775c60694157a769ff1d53a30541be8d"
+    },
+    {
+      "id": 54,
+      "name": "القمر",
+      "count": 55,
+      "file": "surahs/054.json",
+      "sha256": "c94a90bcc1c110c50f23008126ff998a9a28132d6b5a252bc75e1e74cc27e7ce"
+    },
+    {
+      "id": 55,
+      "name": "الرحمن",
+      "count": 78,
+      "file": "surahs/055.json",
+      "sha256": "b6fc2bf504b3f93817477c5c95344dde9eba379d4d1ff0a5051ab1865c142fec"
+    },
+    {
+      "id": 56,
+      "name": "الواقعة",
+      "count": 96,
+      "file": "surahs/056.json",
+      "sha256": "a473886dfa7553d36f0e50f145d135518cdb3158a7c9d94e33b6882df41dc079"
+    },
+    {
+      "id": 57,
+      "name": "الحديد",
+      "count": 29,
+      "file": "surahs/057.json",
+      "sha256": "e3e254ae8d378bb65cb1ecdca42d6fc376e9024cd7cd21ad4908ea473a906bce"
+    },
+    {
+      "id": 58,
+      "name": "المجادلة",
+      "count": 22,
+      "file": "surahs/058.json",
+      "sha256": "8b7eceaf39786b3404c4955dddb34e108b2b37b61cdd6bfd013cc5b9e580791f"
+    },
+    {
+      "id": 59,
+      "name": "الحشر",
+      "count": 24,
+      "file": "surahs/059.json",
+      "sha256": "a37c26b6c15eb7d01e12d6041f927be072346f690c6ffbe09e9db0153afbb673"
+    },
+    {
+      "id": 60,
+      "name": "الممتحنة",
+      "count": 13,
+      "file": "surahs/060.json",
+      "sha256": "f55e35dcde54673ec8fa579863a33d9477a13819ab4895f10962a0a7610402a3"
+    },
+    {
+      "id": 61,
+      "name": "الصف",
+      "count": 14,
+      "file": "surahs/061.json",
+      "sha256": "e1e5c2f0aae4a015bce48ac2760cbbf623ea1424c51ad158b1e917f3979c3958"
+    },
+    {
+      "id": 62,
+      "name": "الجمعة",
+      "count": 11,
+      "file": "surahs/062.json",
+      "sha256": "bd1afe582701122142974a33c085a4de822e4cd91287ab23b1e8f7657b4850aa"
+    },
+    {
+      "id": 63,
+      "name": "المنافقون",
+      "count": 11,
+      "file": "surahs/063.json",
+      "sha256": "d2eb6a2e20393aacee5158c7052be30db10a3776d516edbce1336bead14c4a01"
+    },
+    {
+      "id": 64,
+      "name": "التغابن",
+      "count": 18,
+      "file": "surahs/064.json",
+      "sha256": "7aa7deb8afa82f851600a0aadebc4f07b1c0ca1f2e99eb5ab8f87387aa33895c"
+    },
+    {
+      "id": 65,
+      "name": "الطلاق",
+      "count": 12,
+      "file": "surahs/065.json",
+      "sha256": "3f4ddde174c2423ecf00b9f1b927f7202508de550197be1ad6715853d0dc3ff1"
+    },
+    {
+      "id": 66,
+      "name": "التحريم",
+      "count": 12,
+      "file": "surahs/066.json",
+      "sha256": "58dc26673b1d0b1e97c13bc1155bf7ce14e485ed3ba892acbbf095d815b82a88"
+    },
+    {
+      "id": 67,
+      "name": "الملك",
+      "count": 30,
+      "file": "surahs/067.json",
+      "sha256": "a4f85a45c3ccb8d2c9707a953dc367e30de285431dcd67537bd2f6766c57f211"
+    },
+    {
+      "id": 68,
+      "name": "القلم",
+      "count": 52,
+      "file": "surahs/068.json",
+      "sha256": "e486c307b5a44add1c08bffd2dd94785f558673dc0886579d602df6202fa7580"
+    },
+    {
+      "id": 69,
+      "name": "الحاقة",
+      "count": 52,
+      "file": "surahs/069.json",
+      "sha256": "313945dccb36ba4d2b0255ffa32946c5f7bdcab4688cc02a12df066cb634f613"
+    },
+    {
+      "id": 70,
+      "name": "المعارج",
+      "count": 44,
+      "file": "surahs/070.json",
+      "sha256": "317612e083b56e2f4796fc55cdb56247f096c7f54a12f1039c27303210abb7da"
+    },
+    {
+      "id": 71,
+      "name": "نوح",
+      "count": 28,
+      "file": "surahs/071.json",
+      "sha256": "4c545e8e51911be091f3fe57b51c97629ae0ee7f2e9a8123b5566b4d4f825b83"
+    },
+    {
+      "id": 72,
+      "name": "الجن",
+      "count": 28,
+      "file": "surahs/072.json",
+      "sha256": "2d98006791138dcbbd8c7de28834a28aeb75e7ff3ca4937e7565fd57403f2607"
+    },
+    {
+      "id": 73,
+      "name": "المزمل",
+      "count": 20,
+      "file": "surahs/073.json",
+      "sha256": "a98ddc4e249d04a9ca2092d365cd51e6528e1764f86b39bd909a1facff56fe47"
+    },
+    {
+      "id": 74,
+      "name": "المدثر",
+      "count": 56,
+      "file": "surahs/074.json",
+      "sha256": "03751e35d82582f2c909d79ee783b8c4a25e002be5667322780e058a50d0d54e"
+    },
+    {
+      "id": 75,
+      "name": "القيامة",
+      "count": 40,
+      "file": "surahs/075.json",
+      "sha256": "dda570d91e67717e322c689d2fd87df6cb78a487a13c8f9cbed4aaf611413b68"
+    },
+    {
+      "id": 76,
+      "name": "الانسان",
+      "count": 31,
+      "file": "surahs/076.json",
+      "sha256": "ecfd58d6a6750f59b0d714b54ba9d2ed2a714530682d4666ab11298f99f15785"
+    },
+    {
+      "id": 77,
+      "name": "المرسلات",
+      "count": 50,
+      "file": "surahs/077.json",
+      "sha256": "1cd5a6821376f8336358f3a818b27290cb4dfe44c336bc22fc02da2b830373e9"
+    },
+    {
+      "id": 78,
+      "name": "النبإ",
+      "count": 40,
+      "file": "surahs/078.json",
+      "sha256": "d6a6823a3f8131ef57c73c53186e48975be377cceab4d4a5ed1cd0e142352ed7"
+    },
+    {
+      "id": 79,
+      "name": "النازعات",
+      "count": 46,
+      "file": "surahs/079.json",
+      "sha256": "a26d9e836d96088757a6f2e11663f8642281f01c107ebc6cac62cd6d8e16442f"
+    },
+    {
+      "id": 80,
+      "name": "عبس",
+      "count": 42,
+      "file": "surahs/080.json",
+      "sha256": "483b881e682dd0ab6fcf6decc2f5cecd18f59f0e34154e945a69f7058a40c047"
+    },
+    {
+      "id": 81,
+      "name": "التكوير",
+      "count": 29,
+      "file": "surahs/081.json",
+      "sha256": "d65a2a704a6e17401f76aff0c275f551ad3c3011084697e2def01e7769275631"
+    },
+    {
+      "id": 82,
+      "name": "الإنفطار",
+      "count": 19,
+      "file": "surahs/082.json",
+      "sha256": "d1e0aacac6184aa462e7c3338b515525005f37610f7b126dd68c2d33c6348005"
+    },
+    {
+      "id": 83,
+      "name": "المطففين",
+      "count": 36,
+      "file": "surahs/083.json",
+      "sha256": "b8839a6566006f07072f4211b79531b15cc9789e9de10648e5caece15655e899"
+    },
+    {
+      "id": 84,
+      "name": "الإنشقاق",
+      "count": 25,
+      "file": "surahs/084.json",
+      "sha256": "e94bcb203c124f2ad62bd23d152a8e0a460d4017c8b4a52cae59a693a2ac4786"
+    },
+    {
+      "id": 85,
+      "name": "البروج",
+      "count": 22,
+      "file": "surahs/085.json",
+      "sha256": "2a25c8cb0fe9228f19535edf6c97df72a7952713b10f179b221f58940151d325"
+    },
+    {
+      "id": 86,
+      "name": "الطارق",
+      "count": 17,
+      "file": "surahs/086.json",
+      "sha256": "b8a3ae35c7b4af95c1628bcf04b51c0b4bded90735d8d1dc117c1eee85f3cf58"
+    },
+    {
+      "id": 87,
+      "name": "الأعلى",
+      "count": 19,
+      "file": "surahs/087.json",
+      "sha256": "05e070183f0f7b5e444ee15b8cce1db7efd6f69a8c99e05b42808f6787b6a5ed"
+    },
+    {
+      "id": 88,
+      "name": "الغاشية",
+      "count": 26,
+      "file": "surahs/088.json",
+      "sha256": "78062936ed1f281fe95a04818aebb6a541d4e9fa546408ada4580e1d0cfebeaa"
+    },
+    {
+      "id": 89,
+      "name": "الفجر",
+      "count": 30,
+      "file": "surahs/089.json",
+      "sha256": "e61df5085522d3446210f2384b8ee4e566a0c9c62384b16ee9aa1b1d71fe4953"
+    },
+    {
+      "id": 90,
+      "name": "البلد",
+      "count": 20,
+      "file": "surahs/090.json",
+      "sha256": "3b2b9d03e8b49b9424cdbe19e2acb35f41566168815a73b2fd0f722a472a69ff"
+    },
+    {
+      "id": 91,
+      "name": "الشمس",
+      "count": 15,
+      "file": "surahs/091.json",
+      "sha256": "9bd4341310b210a4f65bb58c0048be3955c224f7dda2de6b1e61eb043d2d0a0a"
+    },
+    {
+      "id": 92,
+      "name": "الليل",
+      "count": 21,
+      "file": "surahs/092.json",
+      "sha256": "aca610ad8455d61b9113c95bc2c192bc0f43f98cead6897c214dd08feba5aaed"
+    },
+    {
+      "id": 93,
+      "name": "الضحى",
+      "count": 11,
+      "file": "surahs/093.json",
+      "sha256": "63d0adfbdb64e553cbfa3d21a57779c6001d69faf20a90f9c333ca2cb1f38dda"
+    },
+    {
+      "id": 94,
+      "name": "الشرح",
+      "count": 8,
+      "file": "surahs/094.json",
+      "sha256": "2a7dc98b6ec6d46167723336cda5709033a53791eb2a802c1858f70523628057"
+    },
+    {
+      "id": 95,
+      "name": "التين",
+      "count": 8,
+      "file": "surahs/095.json",
+      "sha256": "911fe79a9dc1a57b343803b85cecb00d66672353dc7b7b86c624425f2c7c671b"
+    },
+    {
+      "id": 96,
+      "name": "العلق",
+      "count": 19,
+      "file": "surahs/096.json",
+      "sha256": "0f54d00d75a9209c282c0dd56f4330ed6d79e2cec20b76b28a0aa89c75f368f5"
+    },
+    {
+      "id": 97,
+      "name": "القدر",
+      "count": 5,
+      "file": "surahs/097.json",
+      "sha256": "375c680d26dc98bb57210a4592b2a37ff756c6a1e5c7ba51cccde5c6d7a8d0da"
+    },
+    {
+      "id": 98,
+      "name": "البينة",
+      "count": 8,
+      "file": "surahs/098.json",
+      "sha256": "7b1d2391891c3207fda023d7b3e8dfda9607877b3e0d4cc2a738666307a8ae65"
+    },
+    {
+      "id": 99,
+      "name": "الزلزلة",
+      "count": 8,
+      "file": "surahs/099.json",
+      "sha256": "2ea06206a1c3ca90a1a99bc0c1a87c39149b0e64dcea142337c6f907eda76573"
+    },
+    {
+      "id": 100,
+      "name": "العاديات",
+      "count": 11,
+      "file": "surahs/100.json",
+      "sha256": "0bbe5bc9d1ec0d3f3d10d19762f1a6da4f835512133f758d75ef840cadd3c844"
+    },
+    {
+      "id": 101,
+      "name": "القارعة",
+      "count": 11,
+      "file": "surahs/101.json",
+      "sha256": "52ba56934eee11760a7acac6e6aceef1232573f37de7cacfee52113cc1a6307c"
+    },
+    {
+      "id": 102,
+      "name": "التكاثر",
+      "count": 8,
+      "file": "surahs/102.json",
+      "sha256": "74454ee56c6c32506e4836c8ee48b00016c03fcd517013446a960777a4e16b08"
+    },
+    {
+      "id": 103,
+      "name": "العصر",
+      "count": 3,
+      "file": "surahs/103.json",
+      "sha256": "7745e483bb37903df8f4c5ada125e2e18190b62dcfb41f931c9106db4733dc1e"
+    },
+    {
+      "id": 104,
+      "name": "الهمزة",
+      "count": 9,
+      "file": "surahs/104.json",
+      "sha256": "6efc2483bb4cdacba0613a1232db84cc4163680e54b9e5844bd863a755c1548a"
+    },
+    {
+      "id": 105,
+      "name": "الفيل",
+      "count": 5,
+      "file": "surahs/105.json",
+      "sha256": "8e4e25ac1e666f3532c7aab7ef4899dbce8856435b4a359215d9730bc30ddcd9"
+    },
+    {
+      "id": 106,
+      "name": "قريش",
+      "count": 4,
+      "file": "surahs/106.json",
+      "sha256": "899a7c79e66c3185e6936e7d027a3558ddae58f0beab7891c779f7a69c8cb70b"
+    },
+    {
+      "id": 107,
+      "name": "الماعون",
+      "count": 7,
+      "file": "surahs/107.json",
+      "sha256": "a3e03ec3a9e37a2cc3ee5f07a7e6eac58d524ed85df9c4f5ea3eafb5f5a8afff"
+    },
+    {
+      "id": 108,
+      "name": "الكوثر",
+      "count": 3,
+      "file": "surahs/108.json",
+      "sha256": "69c9de26f238f5ccd7794e04213208915c43254f62bfb03adea94bfda787a28b"
+    },
+    {
+      "id": 109,
+      "name": "الكافرون",
+      "count": 6,
+      "file": "surahs/109.json",
+      "sha256": "117656d70920bb81e7b9aee591bb4b2c67481efa0a8ea9958e8d798a671c8ef1"
+    },
+    {
+      "id": 110,
+      "name": "النصر",
+      "count": 3,
+      "file": "surahs/110.json",
+      "sha256": "c7704dca41c9cfb6014658682e758bd78845ddd2c58f85b27ef707c0e0f018ab"
+    },
+    {
+      "id": 111,
+      "name": "المسد",
+      "count": 5,
+      "file": "surahs/111.json",
+      "sha256": "c290a99df3e273e363b722d32133882916fb0334f83255ef367f1f58d3a142a8"
+    },
+    {
+      "id": 112,
+      "name": "الإخلاص",
+      "count": 4,
+      "file": "surahs/112.json",
+      "sha256": "4c112ab31514c4c13bc075cb712aa21543033e1cd9d69acfe24b29d78322e33c"
+    },
+    {
+      "id": 113,
+      "name": "الفلق",
+      "count": 5,
+      "file": "surahs/113.json",
+      "sha256": "c653271116c2d2afb3c173db22944e8dabd2a1358a76d752e059fb9706a47c03"
+    },
+    {
+      "id": 114,
+      "name": "الناس",
+      "count": 6,
+      "file": "surahs/114.json",
+      "sha256": "61f802803821b641c5de62b8aa8ce246a4526292e8bef894b22ccaae2d81997e"
+    }
+  ]
+}

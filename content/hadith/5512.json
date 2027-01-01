@@ -1,0 +1,22 @@
+{
+  "id": 5512,
+  "title": "ما نقصت صدقة من مال، وما زاد الله عبدا بعفو إلا عزا، وما تواضع أحد لله إلا رفعه الله",
+  "hadeeth": "عن أبي هريرة رضي الله عنه عن رسول الله صلى الله عليه وسلم قال: «مَا نَقَصَتْ صَدَقَةٌ مِنْ مَالٍ، وَمَا زَادَ اللهُ عَبْدًا بِعَفْوٍ إِلَّا عِزًّا، وَمَا تَوَاضَعَ أَحَدٌ لِلهِ إِلَّا رَفَعَهُ اللهُ».",
+  "grade": "صحيح",
+  "attribution": "رواه مسلم",
+  "explanation": "يُبَيِّنُ النبيُّ صلى الله عليه وسلم أنَّ الصدقةَ لا تُنقِصُ المالَ، بل تَدْفَعُ عنه الآفات، ويُعَوِّض اللهُ صاحبَها الخيرَ العظيم، فتكون زيادةً لا نقصًا.\n\nوما زاد العفوُ مع القدرة على الانتقام أو المؤاخذة صاحبَه إلا قوةً وعزةً.\n\nوما تواضع وتَذَلَّل أحدٌ لوجه الله، لا خوفًا من أحد، ولا مداراة له، ولا طلبًا لمنفعة منه، إلا كان جزاؤه العُلُوَّ والشرفَ.",
+  "reference": "صحيح مسلم (4/ 2001) (2588).\nتوضيح الأحكام من بلوغ المرام، للبسام (7/ 501).\nمنحة العلام في شرح بلوغ المرام، لعبد الله الفوزان (10/ 354).\nفتح ذي الجلال والإكرام، لابن عثيمين (6/ 438).\nسبل السلام بشرح بلوغ المرام، للصنعاني (2/ 692).",
+  "category": "charity",
+  "narrator": "أبو هريرة",
+  "book": "صحيح مسلم",
+  "number": "2588",
+  "checkedAgainst": "https://sunnah.com/muslim:2588",
+  "publisher": "HadeethEnc.com",
+  "url": "https://hadeethenc.com/ar/browse/hadith/5512",
+  "acquired": "2027-01-01",
+  "sourceHash": "44517027488b1fa79f71359d2fe93e56e0af65d7966a7aa21020d792d5b34e25",
+  "api": "https://hadeethenc.com/api/v1/hadeeths/one/?id=5512&language=ar",
+  "terms": "https://hadeethenc.com/ar/api-docs",
+  "policy": "https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub/blob/main/README_AR.md",
+  "status": "source-checked; independent human review pending"
+}

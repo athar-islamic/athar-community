@@ -1,0 +1,22 @@
+{
+  "id": 8289,
+  "title": "الراحمون يرحمهم الرحمن، ارحموا أهل الأرض يرحمكم من في السماء",
+  "hadeeth": "عن عبد الله بن عمرو رضي الله عنهما أن النبي صلى الله عليه وسلم قال: «الرَّاحِمُونَ يَرْحَمُهمُ الرَّحمنُ، ارحَمُوا أهلَ الأرضِ يَرْحْمْكُم مَن في السّماء».",
+  "grade": "صحيح",
+  "attribution": "رواه أبو داود والترمذي وأحمد",
+  "explanation": "يُبَيِّنُ النبيُّ صلى الله عليه وسلم أنَّ الذين يرحمون غيرَهم يرحمُهم الرحمنُ برحمتِه التي وسعت كلَّ شيء؛ جزاءً وفاقًا.\n\n\nثم أَمَرَ صلى الله عليه وسلم برحمةِ جميعِ مَن في الأرض مِن إنسانٍ أو حيوانٍ أو طيرٍ أو غيرِه من أنواع الخلق وجزاء ذلك أنْ يرحمَكم الله من فوق سمواته.",
+  "reference": "سنن أبي داود (7/ 297) (4941).\nسنن الترمذي (3/ 483) (1924).\nمسند أحمد ط الرسالة (11/ 33) (6494).\nتحفة الأحوذي بشرح جامع الترمذي، لمحمد المباركفورى (6/ 43).\nسلسلة الأحاديث الصحيحة وشيء من فقهها وفوائدها، للألباني (2/ 594).\nمعارج القبول بشرح سلم الوصول إلى علم الأصول، حافظ الحكمي (1/ 156).",
+  "category": "patience",
+  "narrator": "عبد الله بن عمرو",
+  "book": "جامع الترمذي",
+  "number": "1924",
+  "checkedAgainst": "https://sunnah.com/tirmidhi:1924",
+  "publisher": "HadeethEnc.com",
+  "url": "https://hadeethenc.com/ar/browse/hadith/8289",
+  "acquired": "2027-01-01",
+  "sourceHash": "77bad3e9e966a19b08666612241755e6150c8552801c657bc775b8d2d94cc8ed",
+  "api": "https://hadeethenc.com/api/v1/hadeeths/one/?id=8289&language=ar",
+  "terms": "https://hadeethenc.com/ar/api-docs",
+  "policy": "https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub/blob/main/README_AR.md",
+  "status": "source-checked; independent human review pending"
+}

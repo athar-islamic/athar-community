@@ -1,0 +1,22 @@
+{
+  "id": 3719,
+  "title": "سبق المفردون",
+  "hadeeth": "عَنْ أَبِي هُرَيْرَةَ رضي الله عنه قَالَ: كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَسِيرُ فِي طَرِيقِ مَكَّةَ، فَمَرَّ عَلَى جَبَلٍ يُقَالُ لَهُ جُمْدَانُ، فَقَالَ: «سِيرُوا هَذَا جُمْدَانُ، سَبَقَ الْمُفَرِّدُونَ» قَالُوا: وَمَا الْمُفَرِّدُونَ يَا رَسُولَ اللهِ؟ قَالَ: «الذَّاكِرُونَ اللهَ كَثِيرًا وَالذَّاكِرَاتُ».",
+  "grade": "صحيح",
+  "attribution": "رواه مسلم",
+  "explanation": "بَيَّنَ النبيُّ صلى الله عليه وسلم منزلة الذاكرين الله كثيرًا، وأنهم قد انفردوا وسبقوا غيرَهم بنيل الدرجات العُلَى في جنات النعيم، وشبَّههم بجبل جُمدان الذي انفرد عن غيره من الجبال.",
+  "reference": "صحيح مسلم (4/ 2062) (2676).\nنزهة المتقين، لمجموعة من الباحثين (2/ 983).\nتيسير الكريم الرحمن في تفسير كلام المنان، لابن سعدي (ص665).\nبهجة الناظرين، لسليم الهلالي (2/ 510).\nشرح رياض الصالحين، لابن عثيمين (5/ 516).",
+  "category": "remembrance",
+  "narrator": "أبو هريرة",
+  "book": "صحيح مسلم",
+  "number": "2676",
+  "checkedAgainst": "https://sunnah.com/muslim:2676",
+  "publisher": "HadeethEnc.com",
+  "url": "https://hadeethenc.com/ar/browse/hadith/3719",
+  "acquired": "2027-01-01",
+  "sourceHash": "b46ae167b2c223a65e90d735f4c92ed6b47e6ad838c336308f9f3b7ed7051468",
+  "api": "https://hadeethenc.com/api/v1/hadeeths/one/?id=3719&language=ar",
+  "terms": "https://hadeethenc.com/ar/api-docs",
+  "policy": "https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub/blob/main/README_AR.md",
+  "status": "source-checked; independent human review pending"
+}

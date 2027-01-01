@@ -1,0 +1,22 @@
+{
+  "id": 3599,
+  "title": "اليد العليا خير من اليد السفلى",
+  "hadeeth": "عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ رَضِيَ اللَّهُ عَنْهُمَا: أَنَّ رَسُولَ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ وَهُوَ عَلَى المِنْبَرِ، وَذَكَرَ الصَّدَقَةَ، وَالتَّعَفُّفَ، وَالمَسْأَلَةَ: «اليَدُ العُلْيَا خَيْرٌ مِنَ اليَدِ السُّفْلَى، فَاليَدُ العُلْيَا: هِيَ المُنْفِقَةُ، وَالسُّفْلَى: هِيَ السَّائِلَةُ».",
+  "grade": "صحيح",
+  "attribution": "متفق عليه",
+  "explanation": "ذكر النبي صلى الله عليه وسلم وهو يخطب على المنبر الصدقة، والتعفف عن المسألة؛ ثم قال: \n\nاليد العليا المنفقة المعطية خير وأحب إلى الله من اليد السفلى السائلة.",
+  "reference": "صحيح البخاري (2/ 112) (1429).\nصحيح مسلم (2/ 717) (1033).\nبهجة الناظرين شرح رياض الصالحين، لسليم الهلالي (1/ 590).\nنزهة المتقين شرح رياض الصالحين، لمجموعة من الباحثين (1/ 465).\nالتوضيح لشرح الجامع الصحيح، لابن الملقن (10/ 315).\nشرح رياض الصالحين، لابن عثيمين (3/ 388).\nتحفة الأحوذي بشرح جامع الترمذي، المباركفوري (3/ 288).\nتطريز رياض الصالحين، لفيصل آل مبارك (ص212).",
+  "category": "charity",
+  "narrator": "عبد الله بن عمر",
+  "book": "صحيح مسلم",
+  "number": "1033",
+  "checkedAgainst": "https://sunnah.com/muslim:1033",
+  "publisher": "HadeethEnc.com",
+  "url": "https://hadeethenc.com/ar/browse/hadith/3599",
+  "acquired": "2027-01-01",
+  "sourceHash": "96323b8e11e3c7a2694b5f3a1f8e9042e1de6f8d471e68aaad2f6e4ed2c62e70",
+  "api": "https://hadeethenc.com/api/v1/hadeeths/one/?id=3599&language=ar",
+  "terms": "https://hadeethenc.com/ar/api-docs",
+  "policy": "https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub/blob/main/README_AR.md",
+  "status": "source-checked; independent human review pending"
+}

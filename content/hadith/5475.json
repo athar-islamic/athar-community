@@ -1,0 +1,22 @@
+{
+  "id": 5475,
+  "title": "أحب الكلام إلى الله أربع: سبحان الله، والحمد لله، ولا إله إلا الله، والله أكبر، لا يضرك بأيهن بدأت",
+  "hadeeth": "عن سَمُرَة بن جندبٍ رضي الله عنه قال: قال رسول الله صلى الله عليه وسلم: «أَحَبُّ الْكَلَامِ إِلَى اللهِ أَرْبَعٌ: سُبْحَانَ اللهِ، وَالْحَمْدُ لِلهِ، وَلَا إِلَهَ إِلَّا اللهُ، وَاللهُ أَكْبَرُ، لَا يَضُرُّكَ بِأَيِّهِنَّ بَدَأْتَ».",
+  "grade": "صحيح",
+  "attribution": "رواه مسلم",
+  "explanation": "يُبَيِّنُ النبيُّ صلى الله عليه وسلم أنَّ أحبَّ الكلام إلى الله تعالى أربع: \n\nسبحان الله: وتعني تنزيه الله تعالى عن كل نَقْصٍ. \n\nوالحمد لله: وهي وصف الله بالكمال التام مع محبته وتعظيمه. \n\nولا إله إلا الله: أي: لا معبود حق إلا الله. \n\nوالله أكبر: أي: أَجَلُّ وأعظم وأعزُّ من كل شيء. \n\nوأن فضلها وحصول ثوابها لا يقتضي ترتيبَها عند النطق بها.",
+  "reference": "صحيح مسلم (3/ 1685) (2137)، (4/ 2093) (2731)، (4/ 2072) (2695).\nتوضيح الأحكام من بلوغ المرام، للبسام (7/ 540).\nمنحة العلام في شرح بلوغ المرام، لعبد الله الفوزان (10/ 411).\nفتح ذي الجلال والإكرام، لابن عثيمين (6/ 477).\nسبل السلام بشرح بلوغ المرام، للصنعاني (2/ 706).",
+  "category": "remembrance",
+  "narrator": "سمرة بن جندب",
+  "book": "صحيح مسلم",
+  "number": "2137",
+  "checkedAgainst": "https://sunnah.com/muslim:2137a",
+  "publisher": "HadeethEnc.com",
+  "url": "https://hadeethenc.com/ar/browse/hadith/5475",
+  "acquired": "2027-01-01",
+  "sourceHash": "29d2948aeee76eff1ef7f96e6d3df928576c023ccea1f1572aec6bcec1e03aa0",
+  "api": "https://hadeethenc.com/api/v1/hadeeths/one/?id=5475&language=ar",
+  "terms": "https://hadeethenc.com/ar/api-docs",
+  "policy": "https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub/blob/main/README_AR.md",
+  "status": "source-checked; independent human review pending"
+}

@@ -1,0 +1,22 @@
+{
+  "id": 3298,
+  "title": "عجبا لأمر المؤمن، إن أمره كله خير، وليس ذاك لأحد إلا للمؤمن",
+  "hadeeth": "عَنْ صُهَيْبٍ رضي الله عنه قَالَ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «عَجَبًا لِأَمْرِ الْمُؤْمِنِ، إِنَّ أَمْرَهُ كُلَّهُ خَيْرٌ، وَلَيْسَ ذَاكَ لِأَحَدٍ إِلَّا لِلْمُؤْمِنِ، إِنْ أَصَابَتْهُ سَرَّاءُ شَكَرَ، فَكَانَ خَيْرًا لَهُ، وَإِنْ أَصَابَتْهُ ضَرَّاءُ صَبَرَ، فَكَانَ خَيْرًا لَهُ».",
+  "grade": "صحيح",
+  "attribution": "رواه مسلم",
+  "explanation": "يَتَعَجَّبُ صلى الله عليه وسلم مِن شأن المؤمن وأحواله على وجه الاستحسان؛ وذلك لأن أحواله كلها خير، وليس ذلك لأحد إلا للمؤمن؛ \nإن أصابته سرّاءُ شكرَ اللهَ عليها؛ فيحصل له الأجر بالشكر، \nوإن أصابته ضراءُ صبرَ واحتسب الأجر على الله، فيحصل له الأجر بالصبر، فهو في أجر على كل حال.",
+  "reference": "صحيح مسلم (4/ 2295) (2999).\nبهجة الناظرين شرح رياض الصالحين، لسليم الهلالي (1/ 82).\nشرح رياض الصالحين، لابن عثيمين (1/ 197).\nنزهة المتقين شرح رياض الصالحين، لمجموعة من الباحثين (1/ 59).",
+  "category": "patience",
+  "narrator": "صهيب",
+  "book": "صحيح مسلم",
+  "number": "2999",
+  "checkedAgainst": "https://sunnah.com/muslim:2999",
+  "publisher": "HadeethEnc.com",
+  "url": "https://hadeethenc.com/ar/browse/hadith/3298",
+  "acquired": "2027-01-01",
+  "sourceHash": "e50c8d2444267a19fc219382665b65d159ea6c89e3b3b127a7a7c8618a1bd805",
+  "api": "https://hadeethenc.com/api/v1/hadeeths/one/?id=3298&language=ar",
+  "terms": "https://hadeethenc.com/ar/api-docs",
+  "policy": "https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub/blob/main/README_AR.md",
+  "status": "source-checked; independent human review pending"
+}
